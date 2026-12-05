@@ -17,5 +17,5 @@ github id:mosthatedpeace
 Department:computer science
 Names: Gabriel Aminu Garnvwa, 
 Matric:BHU/26/04/09/0098, 
-github id: gabriel garnvwa
+github id: gabrielgarnvwa
 Department: cyber 
