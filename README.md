@@ -1,8 +1,8 @@
 # Local-dictionary-
-Names: Emmanuel victory Bitrus,
+Names: Emmanuel victory Bitrus Team leader
 matric:BHU/26/04/10/0022 
 github id:Lil-B694
-Department: information tech, Team leader
+Department: information tech, 
 Names:Henry Jeghule Humphrey,
 matric:BHU/26/04/09/0103,
 github id:henryjeghulehumphrey-ai
